@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Animal Encyclopedia — 10 Species</title>
+  <meta name="description" content="Professional facts on 10 animals: behavior, diet, appearance, habitat, enemies, and more." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <h1 class="brand">Animal Encyclopedia</h1>
+      <p class="tagline">Concise, professional facts about 10 remarkable species.</p>
+    </div>
+  </header>
+
+  <main id="content" class="container" role="main">
+    <section class="intro">
+      <h2 class="visually-hidden">About this collection</h2>
+      <p>Explore key facts for each animal including behavior, diet, appearance, habitat, conservation status, natural enemies, and more.</p>
+      <p class="note">Tip: Expand cards to reveal detailed sections.</p>
+    </section>
+
+     <section class="services" aria-label="Our Services">
+  <h2>Services</h2>
+  <p>
+    We are dedicated to keeping this encyclopedia growing. If there’s an
+    animal you’d like us to include, let us know!  
+    Our team will continue adding new species and facts regularly to expand the collection.
+  </p>
+
+  <h3>Contact Us</h3>
+  <form class="contact-form" action="https://formspree.io/f/mnnbavgj" method="POST">
+    <label for="name">Your Name:</label>
+    <input type="text" id="name" name="name" required />
+
+    <label for="email">Your Email:</label>
+    <input type="email" id="email" name="email" required />
+
+    <label for="message">Animal Suggestion / Message:</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <button type="submit">Send Suggestion</button>
+  </form>
+</section>
+
+    <section class="grid" aria-label="Animal cards">
+      <!-- 1. Lion -->
+      <article class="card">
+       <img src="pictures/lion.webp"
+     alt="Male lion on savanna" class="card-media" />
+        <div class="card-body">
+          <h3 class="card-title">Lion <span class="scientific">(Panthera leo)</span></h3>
+          <ul class="tags">
+            <li>Habitat: Savanna</li>
+            <li>Diet: Carnivore</li>
+            <li>Status: Vulnerable</li>
+          </ul>
+
+          <p class="summary">Social big cats known for cooperative hunting and pride structures led by related females.</p>
+
+          <details>
+            <summary>Behavior</summary>
+            <p>Lions live in prides; lionesses coordinate hunts, often at night. Males defend territory and cubs.</p>
+          </details>
+
+          <details>
+            <summary>Diet</summary>
+            <p>Large ungulates (zebra, wildebeest, buffalo). Scavenge opportunistically.</p>
+          </details>
+
+          <details>
+            <summary>Appearance</summary>
+            <p>Males have manes; tawny coat aids camouflage; powerful build with large canines and retractable claws.</p>
+          </details>
+
+          <details>
+            <summary>Habitat & Range</summary>
+            <p>Sub-Saharan Africa grasslands and open woodlands.</p>
+          </details>
+
+          <details>
+            <summary>Enemies & Threats</summary>
+            <p>Hyenas compete for food; injuries from prey; major threats include habitat loss and conflict with humans.</p>
+          </details>
+
+          <details>
+            <summary>Quick Facts</summary>
+            <ul class="facts">
+              <li>Average lifespan: 10–14 years (wild)</li>
+              <li>Top speed: ~80 km/h (short bursts)</li>
+              <li>Group: Pride</li>
+              <li>Fun fact: Roar audible up to ~8 km.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <!-- 2. African Elephant -->
+      <article class="card">
+        <img src="pictures/African Elephant.webp" alt="African elephant walking across a plain" class="card-media" />
+        <div class="card-body">
+          <h3 class="card-title">African Elephant <span class="scientific">(Loxodonta africana)</span></h3>
+          <ul class="tags">
+            <li>Habitat: Savanna/Woodland</li>
+            <li>Diet: Herbivore</li>
+            <li>Status: Endangered</li>
+          </ul>
+          <p class="summary">Earth’s largest land animal with complex social bonds and remarkable memory.</p>
+          <details><summary>Behavior</summary><p>Matriarchal herds; sophisticated communication including infrasound; long-distance migrations for water/food.</p></details>
+          <details><summary>Diet</summary><p>Grasses, leaves, bark, fruit; can consume >100 kg/day.</p></details>
+          <details><summary>Appearance</summary><p>Large ears for thermoregulation; trunk with over 40,000 muscles; ivory tusks in both sexes (variable).</p></details>
+          <details><summary>Habitat & Range</summary><p>Sub-Saharan Africa across diverse ecosystems.</p></details>
+          <details><summary>Enemies & Threats</summary><p>Calves vulnerable to lions; main threats are poaching and habitat fragmentation.</p></details>
+          <details><summary>Quick Facts</summary>
+            <ul class="facts">
+              <li>Lifespan: 60–70 years</li>
+              <li>Height: up to ~4 m at shoulder</li>
+              <li>Fun fact: Use trunks to detect water underground.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <!-- 3. Cheetah -->
+      <article class="card">
+        <img src="pictures/cheetah.webp" alt="Cheetah standing alert in grassland" class="card-media" />
+        <div class="card-body">
+          <h3 class="card-title">Cheetah <span class="scientific">(Acinonyx jubatus)</span></h3>
+          <ul class="tags">
+            <li>Habitat: Grassland</li>
+            <li>Diet: Carnivore</li>
+            <li>Status: Vulnerable</li>
+          </ul>
+          <p class="summary">Fastest land mammal built for sprinting with lightweight frame and long tail for balance.</p>
+          <details><summary>Behavior</summary><p>Diurnal hunters; males may form small coalitions; rely on speed and sight over short pursuits.</p></details>
+          <details><summary>Diet</summary><p>Gazelles and small to mid-sized antelopes; minimal scavenging.</p></details>
+          <details><summary>Appearance</summary><p>Spotted coat with black “tear marks” aiding glare reduction; semi-retractable claws for grip.</p></details>
+          <details><summary>Habitat & Range</summary><p>Patchy distribution across eastern and southern Africa; small population in Iran.</p></details>
+          <details><summary>Enemies & Threats</summary><p>Hyenas and lions steal kills; habitat loss and low genetic diversity.</p></details>
+          <details><summary>Quick Facts</summary>
+            <ul class="facts">
+              <li>Top speed: ~100–120 km/h (brief)</li>
+              <li>Lifespan: 10–12 years</li>
+              <li>Fun fact: Tail acts like a rudder at high speed.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <!-- 4. Giraffe -->
+      <article class="card">
+        <img src="pictures/giraffe.webp" alt="Giraffe browsing leaves from a tall acacia tree" class="card-media" />
+        <div class="card-body">
+          <h3 class="card-title">Giraffe <span class="scientific">(Giraffa camelopardalis)</span></h3>
+          <ul class="tags">
+            <li>Habitat: Savanna</li>
+            <li>Diet: Herbivore</li>
+            <li>Status: Vulnerable</li>
+          </ul>
+          <p class="summary">Tall browsers with long tongues adapted to feed on thorny acacias.</p>
+          <details><summary>Behavior</summary><p>Loose social groups; males “neck” to establish dominance.</p></details>
+          <details><summary>Diet</summary><p>Leaves, shoots, flowers; prefer acacia.</p></details>
+          <details><summary>Appearance</summary><p>Up to ~6 m tall; coat patterns vary by subspecies; ossicones on head.</p></details>
+          <details><summary>Habitat & Range</summary><p>Scattered across sub-Saharan Africa in savannas and open woodlands.</p></details>
+          <details><summary>Enemies & Threats</summary><p>Lions and hyenas prey on calves; habitat loss is major threat.</p></details>
+          <details><summary>Quick Facts</summary>
+            <ul class="facts">
+              <li>Tongue length: ~45 cm</li>
+              <li>Heart: powerful to pump blood to head</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <!-- 5. Polar Bear -->
+      <article class="card">
+        <img src="pictures/polar bear.webp" alt="Polar bear walking on sea ice" class="card-media" />
+        <div class="card-body">
+          <h3 class="card-title">Polar Bear <span class="scientific">(Ursus maritimus)</span></h3>
+          <ul class="tags">
+            <li>Habitat: Arctic Sea Ice</li>
+            <li>Diet: Carnivore</li>
+            <li>Status: Vulnerable</li>
+          </ul>
+          <p class="summary">Marine bears specialized for hunting seals on sea ice; strong swimmers.</p>
+          <details><summary>Behavior</summary><p>Solitary; ambush hunts at seal breathing holes; long seasonal movements with ice.</p></details>
+          <details><summary>Diet</summary><p>Primarily ringed and bearded seals; scavenge whale carcasses.</p></details>
+          <details><summary>Appearance</summary><p>Thick insulating fat and hollow fur; black skin to absorb heat.</p></details>
+          <details><summary>Habitat & Range</summary><p>Arctic Circle across North America, Europe, and Asia coasts.</p></details>
+          <details><summary>Enemies & Threats</summary><p>Adult bears have few natural enemies; major threat is loss of sea ice.</p></details>
+          <details><summary>Quick Facts</summary>
+            <ul class="facts">
+              <li>Weight: 300–700+ kg</li>
+              <li>Swim: >100 km possible</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <!-- 6. Emperor Penguin -->
+      <article class="card">
+        <img src="pictures/penguins.jfif" alt="Emperor penguin standing on Antarctic snow" class="card-media" />
+        <div class="card-body">
+          <h3 class="card-title">Emperor Penguin <span class="scientific">(Aptenodytes forsteri)</span></h3>
+          <ul class="tags">
+            <li>Habitat: Antarctic</li>
+            <li>Diet: Carnivore (Fish)</li>
+            <li>Status: Near Threatened</li>
+          </ul>
+          <p class="summary">Largest penguin; famous for winter breeding and cooperative huddling for warmth.</p>
+          <details><summary>Behavior</summary><p>Colonial; males incubate eggs on their feet during harsh winter.</p></details>
+          <details><summary>Diet</summary><p>Fish, krill, squid; deep diving to >500 m recorded.</p></details>
+          <details><summary>Appearance</summary><p>Black-and-white countershading with orange-yellow ear patches.</p></details>
+          <details><summary>Habitat & Range</summary><p>Antarctic sea ice and surrounding waters.</p></details>
+          <details><summary>Enemies & Threats</summary><p>Leopard seals and orcas at sea; changing sea ice affects food and breeding.</p></details>
+          <details><summary>Quick Facts</summary>
+            <ul class="facts">
+              <li>Height: ~115 cm</li>
+              <li>Huddle temp inside: >30°C above ambient</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <!-- 7. Red Kangaroo -->
+      <article class="card">
+        <img src="pictures/kangaroo.webp" alt="Red kangaroo standing in Australian outback" class="card-media" />
+        <div class="card-body">
+          <h3 class="card-title">Red Kangaroo <span class="scientific">(Osphranter rufus)</span></h3>
+          <ul class="tags">
+            <li>Habitat: Arid Grassland</li>
+            <li>Diet: Herbivore</li>
+            <li>Status: Least Concern</li>
+          </ul>
+          <p class="summary">Largest marsupial; powerful hind legs for long-distance hopping and energy efficiency.</p>
+          <details><summary>Behavior</summary><p>Crepuscular; males “box” in dominance contests; live in loose mobs.</p></details>
+          <details><summary>Diet</summary><p>Grasses and forbs; can conserve water effectively.</p></details>
+          <details><summary>Appearance</summary><p>Males reddish-brown, females bluish-grey; long balancing tail.</p></details>
+          <details><summary>Habitat & Range</summary><p>Across mainland Australia, especially interior.</p></details>
+          <details><summary>Enemies & Threats</summary><p>Dingoes and eagles prey on young; drought and vehicle collisions are risks.</p></details>
+          <details><summary>Quick Facts</summary>
+            <ul class="facts">
+              <li>Hop speed: >60 km/h</li>
+              <li>Leap: 8–9 m in a single bound</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <!-- 8. Gray Wolf -->
+      <article class="card">
+        <img src="pictures/gray wolf.webp" alt="Gray wolf in snowy forest" class="card-media" />
+        <div class="card-body">
+          <h3 class="card-title">Gray Wolf <span class="scientific">(Canis lupus)</span></h3>
+          <ul class="tags">
+            <li>Habitat: Forest/Tundra</li>
+            <li>Diet: Carnivore</li>
+            <li>Status: Least Concern*</li>
+          </ul>
+          <p class="summary">Highly social pack hunters with coordinated strategies and complex vocalizations.</p>
+          <details><summary>Behavior</summary><p>Packs with breeding pair; long-range travel and territory defense.</p></details>
+          <details><summary>Diet</summary><p>Deer, elk, moose; also smaller mammals when available.</p></details>
+          <details><summary>Appearance</summary><p>Coat colors vary gray to white/black; keen senses; long legs for endurance.</p></details>
+          <details><summary>Habitat & Range</summary><p>North America, Europe, Asia; habitat varies widely.</p></details>
+          <details><summary>Enemies & Threats</summary><p>Human persecution historically; conflict with livestock; disease outbreaks.</p></details>
+          <details><summary>Quick Facts</summary>
+            <ul class="facts">
+              <li>Howl carries: several kilometers</li>
+              <li>Endurance: 50+ km/day possible</li>
+            </ul>
+          </details>
+          <p class="disclaimer">*Conservation status varies by region/subspecies.</p>
+        </div>
+      </article>
+
+      <!-- 9. Bald Eagle -->
+      <article class="card">
+        <img src="pictures/bald eagle.webp" alt="Bald eagle perched with river in background" class="card-media" />
+        <div class="card-body">
+          <h3 class="card-title">Bald Eagle <span class="scientific">(Haliaeetus leucocephalus)</span></h3>
+          <ul class="tags">
+            <li>Habitat: Near Water</li>
+            <li>Diet: Carnivore (Fish)</li>
+            <li>Status: Least Concern</li>
+          </ul>
+          <p class="summary">Iconic raptor known for powerful talons and large nests reused for years.</p>
+          <details><summary>Behavior</summary><p>Monogamous pairs; impressive aerial displays; territorial around nest sites.</p></details>
+          <details><summary>Diet</summary><p>Fish, waterfowl, carrion; opportunistic piracy from other birds.</p></details>
+          <details><summary>Appearance</summary><p>White head and tail in adults; massive wingspan ~2–2.4 m.</p></details>
+          <details><summary>Habitat & Range</summary><p>North America near coasts, lakes, and rivers.</p></details>
+          <details><summary>Enemies & Threats</summary><p>Nest disturbances, lead poisoning from ingested shot; storms can destroy nests.</p></details>
+          <details><summary>Quick Facts</summary>
+            <ul class="facts">
+              <li>Nest weight: up to a ton over years</li>
+              <li>Vision: ~4–5× human acuity</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <!-- 10. Bottlenose Dolphin -->
+      <article class="card">
+        <img src="pictures/dolphin.webp" alt="Bottlenose dolphin leaping from the sea" class="card-media" />
+        <div class="card-body">
+          <h3 class="card-title">Bottlenose Dolphin <span class="scientific">(Tursiops truncatus)</span></h3>
+          <ul class="tags">
+            <li>Habitat: Coastal/Ocean</li>
+            <li>Diet: Carnivore (Fish)</li>
+            <li>Status: Least Concern*</li>
+          </ul>
+          <p class="summary">Intelligent marine mammals that use echolocation and cooperative hunting tactics.</p>
+          <details><summary>Behavior</summary><p>Live in pods; sophisticated communication; playful behaviors and tool use observed.</p></details>
+          <details><summary>Diet</summary><p>Fish, squid; herd schools into tight balls for efficient capture.</p></details>
+          <details><summary>Appearance</summary><p>Streamlined gray body, curved dorsal fin, pronounced beak.</p></details>
+          <details><summary>Habitat & Range</summary><p>Tropical to temperate oceans worldwide, especially coastal waters.</p></details>
+          <details><summary>Enemies & Threats</summary><p>Orcas and large sharks; bycatch and pollution are major threats.</p></details>
+          <details><summary>Quick Facts</summary>
+            <ul class="facts">
+              <li>Speed: ~30–35 km/h</li>
+              <li>Brain: high encephalization</li>
+            </ul>
+          </details>
+          <p class="disclaimer">*Some regional populations face higher threats.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Animal Encyclopedia. Educational reference page.</p>
+    </div>
+  </footer>
+
+  <!-- (Optional) Progressive enhancement: set current year if JS is enabled -->
+  <script>
+    const y = document.getElementById('year');
+    if (y) y.textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
